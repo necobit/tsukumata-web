@@ -103,3 +103,32 @@ footer {
     max-width: 98vw;
   }
 }
+
+/* スポンサー：ロゴ枠を縦に並べる（追加分は .sponsors の末尾に .sponsor を足す） */
+.sponsors {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5em;
+  margin: 1em 0;
+}
+.sponsor {
+  text-align: center;
+}
+.sponsor a {
+  display: inline-block;
+  background: #fff;
+  border: 1px solid #ccc;
+  padding: 1.2em 1.6em;
+  border-radius: 8px;
+}
+.sponsor img {
+  display: block;
+  width: 200px;
+  max-width: 60vw;
+  height: auto;
+}
+.sponsor p {
+  font-weight: bold;
+  margin: 0.5em 0 0 0;
+}
