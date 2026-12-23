@@ -128,6 +128,10 @@ footer {
   max-width: 60vw;
   height: auto;
 }
+/* 縦長ロゴは幅を絞り、横長ロゴと見た目の大きさを釣り合わせる */
+.sponsor img.logo-tall {
+  width: 100px;
+}
 .sponsor p {
   font-weight: bold;
   margin: 0.5em 0 0 0;
