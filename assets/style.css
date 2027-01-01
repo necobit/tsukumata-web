@@ -136,3 +136,9 @@ footer {
   font-weight: bold;
   margin: 0.5em 0 0 0;
 }
+
+/* 参加サークル一覧（スラッシュ区切りの流し込み、サークル名の途中では改行しない） */
+.circles-list { line-height: 2.1; }
+.circles-list .cname { white-space: nowrap; }
+.circles-list .long { font-size: 0.78em; }
+.circles-list .sep { color: #999; margin: 0 0.15em; }
